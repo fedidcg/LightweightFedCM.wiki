@@ -12,9 +12,9 @@
 | multi IDP | yes | yes** |
 | BYO-IDP | yes | yes** |
 | IDP HTTP endpoints | 0 or 1 that replies 200 OK to RPs in the Origin Header | 3 or 4 custom endpoints |
-| .well-known | no | yes, on eTLD+1 |
+| .well-known file required | no | yes, on eTLD+1 |
 | UI shown | account picker | account picker, ToS/PP dialog |
-| account picker control | icon and name*** | picture, name, email, given name, "context", domain hint, login hints, optional ToS/PP bypass, color, background color, identity provider icon, identity provider name | 
+| account picker control by IDP and RP | icon and name*** | picture, name, email, given name, "context", domain hint, login hints, optional ToS/PP bypass, color, background color, identity provider icon, identity provider name | 
 
 
 
