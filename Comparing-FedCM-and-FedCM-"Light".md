@@ -19,7 +19,9 @@
 
 
 \* tokens are just arbitrary IDP data.
+
 \*\* proposed extension
+
 \*\*\* If you want more control, it is advised you show website-specific information in the icon/name and use an IDP page to present auth choices.
 
 ## Privacy Implications
