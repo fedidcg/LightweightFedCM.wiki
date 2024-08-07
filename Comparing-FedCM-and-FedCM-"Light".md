@@ -34,6 +34,6 @@
 | Allows navigational tracking | yes | no |
 | Timing attack | only via navigation* | yes |
 | IDP can not learn about RP until the user selects it | only via navigation* | yes |
-| Lifetime of IDP-RP-Linkage | until  `navigator.credentials.preventSilentAccess` is called (should RP logout) | forever |
+| Lifetime of IDP-RP-Linkage | until  `navigator.credentials.preventSilentAccess` is called (should be when the RP logs out) | forever |
 
 \* the navigation is the equivalent of a window.open call initiated by the RP
