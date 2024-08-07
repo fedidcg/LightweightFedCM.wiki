@@ -9,8 +9,8 @@
 | round trips to IDP to show UI | 0 or 1 | 3 |
 | allow Storage Access autogrant | yes | yes |
 | account chooser UI hints | stored in-browser, with lifetime specified by IDP | dynamically fetched |
-| multi IDP | yes | yes** |
-| BYO-IDP | yes | yes** |
+| multiple IDPs supported | yes | yes** |
+| BYO-IDP supported | yes | yes** |
 | IDP HTTP endpoints | 0 or 1 that replies 200 OK to RPs in the Origin Header | 3 or 4 custom endpoints |
 | .well-known file required | no | yes, on eTLD+1 |
 | UI shown | account picker | account picker, ToS/PP dialog |
