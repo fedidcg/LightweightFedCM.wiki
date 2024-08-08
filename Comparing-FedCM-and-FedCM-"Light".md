@@ -17,7 +17,7 @@
 | UI shown | account picker | account picker, ToS/PP dialog |
 | account picker control by IDP and RP | icon and name*** | picture, name, email, given name, "context", domain hint, login hints, optional ToS/PP bypass, color, background color, identity provider icon, identity provider name | 
 | login status endpoint | `navigator.credentials.store` | `navigator.login.setStatus` | 
-| unlinking API | re-store the credential, ineffective for the RP | IdentityProvider.disconnect() |
+| unlinking API | re-store the credential, ineffective for the RP | `IdentityProvider.disconnect()` |
 
 
 
