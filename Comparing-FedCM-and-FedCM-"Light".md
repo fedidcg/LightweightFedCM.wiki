@@ -6,7 +6,7 @@
 | token* lifetime | until overwritten by the IDP | API-call duration |
 | where tokens* are stored | in the browser | not stored |
 | are tokens* RP-specific? | no, unless you store a credential for each RP the IDP may have for that user | yes |
-| how does the RP communicate to the IDP? | via URL parameters only if the IDP hasn't stored an effective credential yet, or via unpartitioned network requests after the UI is shown | the `nonce` parameter |
+| how does the RP communicate to the IDP? | via URL parameters only if the IDP hasn't stored an effective credential yet, or via unpartitioned network requests after the UI is shown | the `nonce` parameter (and `params` parameter\*\*) |
 | account chooser UI hints | stored in-browser, with lifetime specified by IDP | dynamically fetched |
 | allow Storage Access autogrant | yes | yes |
 | multiple IDPs supported | yes | yes** |
@@ -17,6 +17,7 @@
 | UI shown | account picker | account picker, ToS/PP dialog |
 | account picker control by IDP and RP | icon and name*** | picture, name, email, given name, "context", domain hint, login hints, optional ToS/PP bypass, color, background color, identity provider icon, identity provider name | 
 | login status endpoint | `navigator.credentials.store` | `navigator.login.setStatus` | 
+| unlinking API | re-store the credential, ineffective for the RP | IdentityProvider.disconnect() |
 
 
 
