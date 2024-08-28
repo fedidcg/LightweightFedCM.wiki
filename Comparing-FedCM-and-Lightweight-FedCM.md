@@ -1,6 +1,6 @@
 ## Functionality
 
-| | FedCM "Light" | FedCM |
+| | Lightweight FedCM | FedCM |
 | --- | --- | --- |
 | when token* creation occurs | IDP page | RP page |
 | token* lifetime | until overwritten by the IDP | API-call duration |
@@ -29,7 +29,7 @@
 
 ## Privacy Implications
 
-| | FedCM "Light" | FedCM |
+| | Lightweight FedCM | FedCM |
 | --- | --- | --- |
 | Works without 3PC | yes | yes |
 | Allows navigational tracking | yes | no |
@@ -38,3 +38,4 @@
 | Lifetime of IDP-RP-Linkage | until  `navigator.credentials.preventSilentAccess` is called (should be when the RP logs out) | forever |
 
 \* the navigation is the equivalent of a window.open call initiated by the RP
+
